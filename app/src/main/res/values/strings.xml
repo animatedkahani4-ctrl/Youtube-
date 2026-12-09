@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">YT Extractor</string>
+    <string name="header_title">YT Metadata Extractor</string>
+    <string name="header_subtitle">Instant thumbnails, descriptions &amp; SEO tags</string>
+    <string name="url_input_label">YouTube Video URL</string>
+    <string name="url_input_placeholder">Paste youtube.com, shorts, or youtu.be link…</string>
+    <string name="action_paste">Paste</string>
+    <string name="action_extract">Extract Details</string>
+    <string name="action_extracting">Extracting…</string>
+    <string name="action_clear_url">Clear URL</string>
+    <string name="action_toggle_theme">Toggle dark or light theme</string>
+    <string name="action_download_thumbnail">Download HD Thumbnail</string>
+    <string name="action_downloading">Downloading…</string>
+    <string name="action_copy_title">Copy Title</string>
+    <string name="action_copy_description">Copy Description</string>
+    <string name="action_copy_all_tags">Copy All Tags (Comma Separated)</string>
+    <string name="action_retry_ai">Retry AI Extraction</string>
+    <string name="card_thumbnail_title">Thumbnail Preview</string>
+    <string name="card_video_title">Video Title</string>
+    <string name="card_description_title">Video Description</string>
+    <string name="card_tags_title">SEO Tags &amp; Keywords</string>
+    <string name="badge_ai_grounded">Gemini + Search</string>
+    <string name="badge_shorts">SHORTS</string>
+    <string name="badge_video">VIDEO</string>
+    <string name="toast_copied">Copied!</string>
+    <string name="toast_clipboard_empty">Clipboard is empty</string>
+    <string name="toast_thumbnail_saved">HD Thumbnail saved to Pictures!</string>
+    <string name="error_invalid_url_title">Invalid YouTube URL</string>
+    <string name="error_invalid_url_hint">Please paste a valid youtube.com/watch?v=…, youtube.com/shorts/…, or youtu.be/… link.</string>
+    <string name="empty_state_title">Ready to Extract Metadata</string>
+    <string name="empty_state_body">Paste any YouTube video, Shorts, or youtu.be link above to inspect high-res thumbnails, titles, descriptions, and SEO keywords.</string>
+    <string name="grounding_sources_label">Search Grounding Sources</string>
+</resources>

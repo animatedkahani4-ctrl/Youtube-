@@ -1,0 +1,6 @@
+{
+  "name": "YT Extractor",
+  "description": "Extract YouTube video thumbnails, titles, descriptions, and SEO tags with Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
